@@ -1,0 +1,41 @@
+<vbox>
+  <groupbox>
+    <label
+      value="Better Reader Hover Popups"
+      style="font-weight: bold; margin-top: 10px; margin-left: 10px" />
+
+    <checkbox
+      id="better-reader-hover-popups-enabled"
+      label="Require a trigger key for reader hover popups"
+      preference="extensions.zotero.betterReaderHoverPopups.enabled" />
+
+    <label
+      value="Trigger key"
+      style="margin-top: 10px" />
+    <menulist
+      id="better-reader-hover-popups-trigger-key"
+      preference="extensions.zotero.betterReaderHoverPopups.triggerKey">
+      <menupopup>
+        <menuitem
+          label="Shift"
+          value="shift" />
+        <menuitem
+          label="Option / Alt"
+          value="alt" />
+        <menuitem
+          label="Control"
+          value="ctrl" />
+        <menuitem
+          label="Command"
+          value="meta" />
+        <menuitem
+          label="No trigger key"
+          value="none" />
+      </menupopup>
+    </menulist>
+
+    <description style="margin-top: 10px">
+      Changes apply after the next mouse or keyboard event in an open reader tab. Restart Zotero if a reader tab does not pick up the new setting.
+    </description>
+  </groupbox>
+</vbox>

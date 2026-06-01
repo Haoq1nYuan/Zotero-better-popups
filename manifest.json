@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "Better Reader Hover Popups",
+  "version": "0.1.0",
+  "description": "Shows Zotero reader hover popups only while a chosen trigger key is held.",
+  "author": "Mr.MicroPaw",
+  "homepage_url": "https://github.com/Haoq1nYuan/zotero-better-popups",
+  "applications": {
+    "zotero": {
+      "id": "zotero-better-popups",
+      "update_url": "https://github.com/Haoq1nYuan/zotero-better-popups/releases/download/release/updates.json",
+      "strict_min_version": "8.999",
+      "strict_max_version": "9.*"
+    }
+  }
+}
